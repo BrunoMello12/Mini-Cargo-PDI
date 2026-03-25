@@ -1,3 +1,3 @@
 module.exports = {
-  preset: 'react-native',
+  preset: './node_modules/react-native/jest-preset.js',
 };
